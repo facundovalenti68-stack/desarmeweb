@@ -1,0 +1,18 @@
+{
+  "name": "desarme-pallets-v2",
+  "version": "2.0.0",
+  "description": "App de registro diario de desarme de pallets - HORES",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5"
+  }
+}
